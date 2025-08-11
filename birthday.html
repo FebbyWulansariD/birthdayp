@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Birthday BiwBiww!</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Quicksand", sans-serif;
+        background: linear-gradient(to bottom right, #96546e, #e0ccff);
+        color: #333;
+        text-align: center;
+        overflow-x: hidden;
+      }
+      h1 {
+        font-family: "Pacifico", cursive;
+        font-size: 3em;
+        color: #64133c;
+        margin-top: 30px;
+      }
+      p {
+        font-size: 1.2em;
+        padding: 10px 30px;
+      }
+      .photo {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 5px dotted #fff;
+        margin: 20px auto;
+        object-fit: cover;
+        box-shadow: 0 0 20px pink;
+      }
+      button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 30px;
+        background-color: #ff99cc;
+        color: white;
+        font-size: 1em;
+        cursor: pointer;
+        margin-top: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        transition: 0.3s ease;
+      }
+      button:hover {
+        background-color: #ff66a3;
+      }
+      .bunga {
+        position: absolute;
+        width: 80px;
+        height: 105px;
+        border-radius: 50%;
+        opacity: 1;
+        animation: float 5s infinite ease-in-out;
+      }
+      .b1 {
+        top: 10%;
+        left: 10%;
+      }
+      .b2 {
+        top: 30%;
+        right: 10%;
+      }
+      .b3 {
+        bottom: 15%;
+        left: 20%;
+      }
+      .b4 {
+        bottom: 15%;
+        right: 20%;
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img src="img/fp3.jpg" class="photo" alt="Foto Pebiiolaa" />
+    <h1>Happy Birthday Pouwlinaa! 🎂🎉</h1>
+    <p>
+      OEMJIIII!!! Hari ini hari ulang tahun, Pouwww~ 🥳<br />
+      Semoga hari ini dan seterusnya selalu penuh dengan hal-hal baik.<br />
+      Semoga kamu makin bahagia, dan makin kuat ngadepin hidup (termasuk drama
+      Tugas & Cinta 😭). </p>
+    <p>LOVE U GURLL 💘💘💘</p> 
+    <p>
+      From: Pebiiolaa
+    </p>
+    
+
+    <button onclick="alert('Semoga kamu selalu waras & bahagia ya, Pouww ✨🫶')">
+      KLIKK SINIII 💕
+    </button>
+
+    <!-- Bunga-bunga lucu -->
+    <img src="img/fp9.jpg" class="bunga b1" />
+    <img src="img/fp14.jpg" class="bunga b2" />
+    <img src="img/fp2.jpg" class="bunga b3" />
+    <img src="img/gcn7.jpg" class="bunga b4" />
+
+    <button id="toggleMusic">🎵 Musik</button>
+     <!-- Musik -->
+     <audio id="bgMusic" src="laguu.mp3" loop></audio>
+  </div>
+
+    <script>
+    const bgMusic = document.getElementById("bgMusic");
+const toggleMusic = document.getElementById("toggleMusic");
+    toggleMusic.addEventListener("click", () => {
+  if (bgMusic.paused) {
+    bgMusic.muted = false;
+    bgMusic.volume = 1;
+    bgMusic.play()
+      .then(() => {
+        toggleMusic.textContent = "🔇 Matikan Musik";
+      })
+      .catch((err) => {
+        console.error("Gagal memutar musik:", err);
+      });
+  } else {
+    bgMusic.pause();
+    toggleMusic.textContent = "🎵 Musik";
+  }
+});
+  </script>
+  </body>
+</html>
